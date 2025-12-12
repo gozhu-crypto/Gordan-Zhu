@@ -1,0 +1,64 @@
+body {
+  padding-top: 70px;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #1e2a35;  
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ffffff; 
+}
+
+.navbar-brand {
+  color: #1f3d73;  
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #1f3d73;  
+  font-weight: 400;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  color: #0056b3; 
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e2a35; 
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #1e2a35; 
+}
+
+/* Footer */
+footer {
+  background-color: #f8f9fa;
+  color: #1f3d73; 
+  font-size: 0.85rem;
+}
+
+/* Image */
+.headshot-img {
+  max-width: 300px;
+  border-radius: 12px;
+}
